@@ -1,0 +1,32 @@
+# Angular
+.angular/
+dist/
+
+# React
+build/
+.DS_Store
+
+# Vue.js
+dist/
+node_modules/
+
+# Flask
+*.pyc
+__pycache__/
+instance/
+.env
+venv/
+
+# Express
+node_modules/
+logs/
+*.log
+
+# NestJS
+dist/
+nest-cli.json
+
+# General IDE and OS files
+.idea/
+.vscode/
+*.swp
